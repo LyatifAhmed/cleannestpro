@@ -11,7 +11,7 @@ export default function TermsPage() {
     <main className="min-h-screen bg-[#fcfbf8] text-slate-900">
       <section className="mx-auto max-w-4xl px-6 py-16 md:px-8">
         <div className="rounded-[32px] border border-slate-200 bg-white p-8 shadow-sm md:p-12">
-          <p className="text-sm text-slate-500">Last updated: 29 July 2026</p>
+          <p className="text-sm text-slate-500">Last updated: 1 December 2026</p>
 
           <h1 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
             Terms of Service

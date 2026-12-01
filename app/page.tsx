@@ -46,8 +46,8 @@ type FrequencyType =
 
 type LanguageType = "Turkish" | "English" | "Russian";
 
-const TERMS_VERSION = "2026-07-28";
-const PRIVACY_VERSION = "2026-07-28";
+const TERMS_VERSION = "2026-12-01";
+const PRIVACY_VERSION = "2026-12-01";
 
 type FormState = {
   fullName: string;

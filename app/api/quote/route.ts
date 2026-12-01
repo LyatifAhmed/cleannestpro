@@ -9,8 +9,8 @@ const MAX_PROPERTY_PHOTOS = 5;
 const MAX_PHOTO_BYTES = 700 * 1024;
 const MAX_TOTAL_PHOTO_BYTES = 3.5 * 1024 * 1024;
 // Keep these values identical to TERMS_VERSION and PRIVACY_VERSION in app/page.tsx.
-const CURRENT_TERMS_VERSION = "2026-07-28";
-const CURRENT_PRIVACY_VERSION = "2026-07-28";
+const CURRENT_TERMS_VERSION = "2026-12-01";
+const CURRENT_PRIVACY_VERSION = "2026-12-01";
 
 type QuotePayload = {
   quoteReference?: string;

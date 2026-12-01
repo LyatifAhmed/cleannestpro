@@ -339,12 +339,12 @@ const dictionary: Record<string, [string, string]> = {
     "Есть ли животные?"
   ],
   "Cleaning product preferences (no medical details)": [
-    "Alerji veya ürün kısıtlaması",
-    "Аллергии или ограничения по средствам"
+    "Temizlik ürünü tercihleri (sağlık bilgisi yazmayınız)",
+    "Предпочтения по чистящим средствам (без медицинских данных)"
   ],
   "For example, fragrance-free products": [
-    "Yok, parfümsüz ürünler…",
-    "Нет, без ароматизаторов…"
+    "Örneğin, parfümsüz ürünler",
+    "Например, средства без ароматизаторов"
   ],
   "Timing & access": [
     "Zamanlama ve erişim",

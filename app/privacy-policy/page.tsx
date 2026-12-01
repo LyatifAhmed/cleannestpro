@@ -11,7 +11,7 @@ export default function PrivacyPolicyPage() {
     <main className="min-h-screen bg-[#fcfbf8] text-slate-900">
       <section className="mx-auto max-w-4xl px-6 py-16 md:px-8">
         <div className="rounded-[32px] border border-slate-200 bg-white p-8 shadow-sm md:p-12">
-          <p className="text-sm text-slate-500">Last updated: July 2026</p>
+          <p className="text-sm text-slate-500">Last updated: 1 December 2026</p>
 
           <h1 className="mt-4 text-4xl font-semibold tracking-tight md:text-5xl">
             Privacy Policy
@@ -170,7 +170,7 @@ export default function PrivacyPolicyPage() {
                   settings control at the bottom of the site.
                 </p>
                 <p>
-                  Essential site functions, including a limited draft of non-contact quote selections stored in your browser for up to 24 hours after the last update, are separate from optional
+                  Essential site functions, including a limited draft of non-contact quote selections stored in your browser, which expires after 24 hours and is removed on the next visit or successful submission, are separate from optional
                   analytics. Google and Microsoft may process analytics data
                   under their respective privacy notices.
                 </p>
