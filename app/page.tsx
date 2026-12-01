@@ -802,10 +802,13 @@ export default function Home() {
   }, [photoPreviews]);
 
   useEffect(() => {
-    const savedDraft = window.localStorage.getItem("cleannestpro-quote-draft");
+    window.localStorage.removeItem("cleannestpro-quote-draft");
+    const savedDraft = window.localStorage.getItem("cleannestpro-quote-draft-v2");
     if (savedDraft) {
       try {
-        const parsed = JSON.parse(savedDraft) as Partial<FormState>;
+        const draft = JSON.parse(savedDraft) as { expiresAt: number; fields: Partial<FormState> };
+        if (!draft.expiresAt || draft.expiresAt <= Date.now()) throw new Error("Expired draft");
+        const parsed = draft.fields;
         setForm({
           ...createInitialState(),
           ...parsed,
@@ -814,7 +817,7 @@ export default function Home() {
           formStartedAt: Date.now(),
         });
       } catch {
-        window.localStorage.removeItem("cleannestpro-quote-draft");
+        window.localStorage.removeItem("cleannestpro-quote-draft-v2");
       }
     }
     // Source-page language controls the quote experience, not the visitor's IP.
@@ -843,8 +846,8 @@ export default function Home() {
     if (!draftReady || submitted) return;
     const timer = window.setTimeout(() => {
       window.localStorage.setItem(
-        "cleannestpro-quote-draft",
-        JSON.stringify({ ...form, termsAccepted: false, website: "" }),
+        "cleannestpro-quote-draft-v2",
+        JSON.stringify({ expiresAt: Date.now() + 24 * 60 * 60 * 1000, fields: { serviceType: form.serviceType, propertyType: form.propertyType, bathrooms: form.bathrooms, frequency: form.frequency, furnished: form.furnished, suppliesNeeded: form.suppliesNeeded, extraTasks: form.extraTasks } }),
       );
     }, 350);
     return () => window.clearTimeout(timer);
@@ -1037,7 +1040,7 @@ export default function Home() {
 
       trackQuoteEvent("quote_form_submitted");
       setSubmitted(true);
-      window.localStorage.removeItem("cleannestpro-quote-draft");
+      window.localStorage.removeItem("cleannestpro-quote-draft-v2");
       setForm({
         ...createInitialState(),
         preferredLanguage: quoteLocale === "tr" ? "Turkish" : quoteLocale === "ru" ? "Russian" : "English",
@@ -2170,14 +2173,14 @@ export default function Home() {
                           </Select>
                         </Field>
                         <Field>
-                          <Label htmlFor="allergies">{t("Allergies or product restrictions")}</Label>
+                          <Label htmlFor="allergies">{t("Cleaning product preferences (no medical details)")}</Label>
                           <Input
                             id="allergies"
                             value={form.allergies}
                             onChange={(e) =>
                               updateField("allergies", e.target.value)
                             }
-                            placeholder={t("None, fragrance-free products…")}
+                            placeholder={t("For example, fragrance-free products")}
                           />
                         </Field>
                       </div>

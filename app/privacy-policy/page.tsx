@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy | CleanNestPro",
   description:
-    "Privacy Policy for CleanNestPro, a UK-based and Antalya-connected home cleaning coordination service for international clients.",
+    "Privacy Policy for CleanNestPro, a UK-based cleaning service delivered through independent subcontractors in Antalya.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -60,7 +60,7 @@ export default function PrivacyPolicyPage() {
                   <li>Phone number</li>
                   <li>Preferred language</li>
                   <li>Property location and quote request details</li>
-                  <li>Access details, notes, and service preferences</li>
+                  <li>Access details, notes, cleaning product preferences, and optional property photos</li>
                   <li>Booking dates, payment status, cancellation, and refund records</li>
                   <li>Messages submitted through our quote form or website assistant</li>
                   <li>Any information submitted through our quote or application forms</li>
@@ -104,8 +104,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <ul className="list-disc space-y-2 pl-6">
                   <li>
-                    <strong>Consent</strong> — for example where you voluntarily
-                    submit a quote request, form, or enquiry
+                    <strong>Consent</strong> — for example for optional analytics where consent is required
                   </li>
                   <li>
                     <strong>Legitimate interests</strong> — such as operating,
@@ -131,11 +130,10 @@ export default function PrivacyPolicyPage() {
               </h2>
               <div className="mt-4 space-y-4 leading-8 text-slate-600">
                 <p>
-                  CleanNestPro coordinates enquiries, quote handling,
-                  communication standards, and parts of the booking process.
+                  CleanNestPro sells cleaning services to its customers and manages enquiries, quotes, bookings, payments and customer support.
                 </p>
                 <p>
-                  In some cases, the actual cleaning service may be carried out
+                  The physical cleaning service may be carried out
                   by a selected independent local provider or local company in
                   Antalya.
                 </p>
@@ -172,8 +170,7 @@ export default function PrivacyPolicyPage() {
                   settings control at the bottom of the site.
                 </p>
                 <p>
-                  Essential site functions, including the draft of your quote
-                  form stored in your browser, are separate from optional
+                  Essential site functions, including a limited draft of non-contact quote selections stored in your browser for up to 24 hours after the last update, are separate from optional
                   analytics. Google and Microsoft may process analytics data
                   under their respective privacy notices.
                 </p>
@@ -299,7 +296,7 @@ export default function PrivacyPolicyPage() {
                   the United Kingdom or European Economic Area.
                 </p>
                 <p>
-                  Where required, we use appropriate safeguards for
+                  Where required, international transfers must be subject to appropriate safeguards for
                   international transfers, which may include adequacy
                   regulations, approved contractual safeguards, or other lawful
                   transfer mechanisms under applicable data protection law.

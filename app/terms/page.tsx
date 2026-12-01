@@ -20,7 +20,7 @@ export default function TermsPage() {
           <p className="mt-6 leading-8 text-slate-600">
             These Terms of Service govern your use of the CleanNestPro website,
             availability and quote process, flexible date options, bookings,
-            payments, and cleaning coordination services. By using this website,
+            payments, and cleaning services delivered through independent subcontractors. By using this website,
             submitting a request, accepting an available option or quote, or
             completing payment, you agree to these terms.
           </p>
@@ -34,7 +34,7 @@ export default function TermsPage() {
               <div className="mt-4 space-y-4 leading-8 text-slate-600">
                 <p>
                   CleanNestPro provides a UK-based, customer-experience-led
-                  cleaning coordination service for international customers in
+                  cleaning service for customers in
                   Antalya. We receive availability and quote requests, clarify
                   requirements, approach suitable independent local providers,
                   present available options, issue quotes, take payment, provide
@@ -774,7 +774,7 @@ export default function TermsPage() {
 
                 <p>
                   Registered office: 66 Paul Street, London EC2A
-                  4NE, United Kingdom
+                  4NA, United Kingdom
                 </p>
 
                 <p>Company Number: 16274319</p>

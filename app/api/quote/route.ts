@@ -207,15 +207,15 @@ function buildAdminHtml(data: QuotePayload, photoCount: number) {
           ${row("Any pets?", data.pets)}
           ${row("Need cleaning supplies brought?", data.suppliesNeeded)}
           ${row("Extra tasks", data.extraTasks?.length ? data.extraTasks.join(", ") : "None")}
-          ${row("Sofa type", data.sofaType || "Not selected")}
-          ${row("Approx sofa seats", data.sofaSeats || "Not selected")}
-          ${row("Armchairs", data.armchairCount || "0")}
+          ${data.extraTasks?.includes("Sofa & armchair deep cleaning") ? row("Sofa type", data.sofaType || "Not selected") : ""}
+          ${data.extraTasks?.includes("Sofa & armchair deep cleaning") ? row("Approx sofa seats", data.sofaSeats || "Not selected") : ""}
+          ${data.extraTasks?.includes("Sofa & armchair deep cleaning") ? row("Armchairs", data.armchairCount || "0") : ""}
           ${row("Curtain count / rooms", data.curtainCount || "Not selected")}
           ${row("Curtain type", data.curtainType || "Not selected")}
           ${row("Single mattresses", data.singleMattressCount || "0")}
           ${row("Double mattresses", data.doubleMattressCount || "0")}
           ${row("King / queen mattresses", data.kingMattressCount || "0")}
-          ${row("Allergies / product restrictions", data.allergies || "None")}
+          ${row("Cleaning product preferences", data.allergies || "None")}
           ${row("Parking", data.parkingAvailable || "Not provided")}
           ${row("Access details", data.accessDetails || "Not provided")}
           ${row("Special notes", data.specialNotes || "None")}
