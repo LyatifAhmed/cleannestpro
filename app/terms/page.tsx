@@ -471,10 +471,11 @@ export default function TermsPage() {
                 </p>
 
                 <p>
-                  References on the website to a European-standard or
-                  internationally managed experience describe CleanNestPro&apos;s
-                  approach to communication, coordination, transparency,
-                  customer care, and problem resolution. They do not mean that
+                  Our service experience for international clients describes
+                  CleanNestPro&apos;s approach to multilingual communication,
+                  written coordination, transparency, customer care and problem
+                  resolution. It is not a claim of compliance with a named
+                  certification or external cleaning standard. We do not promise that
                   every local property, surface, stain, or item can be restored
                   to an as-new appearance, and they are not a guarantee of a
                   flawless or identical visual result in every property.

@@ -110,7 +110,7 @@ export default async function TurkishServicePage({ params }: { params: Promise<{
           <h2 className="text-xl font-semibold">Hizmet bölgeleri</h2>
           <p className="mt-4 leading-7 text-slate-600">{p.location}</p>
           <h3 className="mt-7 text-lg font-semibold">Neden CleanNestPro?</h3>
-          <p className="mt-3 leading-7 text-slate-600">Türkçe iletişim, yazılı hizmet kapsamı, uluslararası ödeme altyapısı ve hizmet sonrası takip. Bağımsız yerel partnerlerin çalışmasını koordine ediyoruz.</p>
+          <p className="mt-3 leading-7 text-slate-600">Türkçe, İngilizce ve Rusça iletişim; yazılı hizmet kapsamı, teyit edilmiş fiyat ve hizmet sonrası takip. Temizliği bağımsız yerel ekipler yapar, CleanNestPro süreç boyunca iletişim noktanız olur.</p>
         </aside>
       </section>
       <section className="bg-white px-6 py-16">

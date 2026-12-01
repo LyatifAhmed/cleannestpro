@@ -313,7 +313,7 @@ export default function Footer({ locale = "en" }: { locale?: "en" | "ru" }) {
 
             <p className="text-xs text-slate-400 dark:text-slate-500">
               UK-based, Antalya-connected, and designed for clients who value
-              clarity, trust, and international standards.
+              clear communication, written coordination and service follow-up.
             </p>
           </div>
 

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
   title: "Premium Home Cleaning in Antalya | CleanNestPro",
   description:
-    "Premium home cleaning in Antalya for expats, holiday homeowners, and Airbnb hosts. English, Russian and Turkish support.",
+    "Home cleaning in Antalya for expats, holiday homeowners and Airbnb hosts. Local providers, written quotes, English, Russian and Turkish support.",
 
   keywords: [
     "home cleaning Antalya",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Premium Home Cleaning in Antalya | CleanNestPro",
     description:
-      "Premium home cleaning in Antalya for expats, holiday homeowners, and Airbnb hosts.",
+      "Home cleaning in Antalya with local providers, clear written quotes and multilingual customer support.",
     url: "https://www.cleannestpro.com",
     siteName: "CleanNestPro",
     type: "website",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Premium Home Cleaning in Antalya | CleanNestPro",
     description:
-      "Premium home cleaning in Antalya for expats, holiday homeowners, and Airbnb hosts.",
+      "Home cleaning in Antalya with local providers, clear written quotes and multilingual customer support.",
     images: ["https://www.cleannestpro.com/og-image.jpg"],
   },
 

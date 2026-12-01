@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Airbnb Cleaning in Antalya | Reliable Turnover Service",
   description:
-    "Reliable Airbnb cleaning in Antalya for hosts and property managers. Guest-ready cleaning, quick turnovers, and consistent standards for short-term rentals.",
+    "Airbnb cleaning in Antalya for hosts and property managers. Arrange guest turnovers with local providers, a written checklist and clear coordination.",
   keywords: [
     "Airbnb cleaning Antalya",
     "short term rental cleaning Antalya",
@@ -83,10 +83,10 @@ export default function AirbnbCleaningAntalyaPage() {
           </h1>
 
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            CleanNestPro provides reliable Airbnb cleaning in Antalya for hosts,
-            property managers, and short-term rental owners. We focus on
-            consistent, guest-ready standards that help properties look and feel
-            right for every arrival.
+            CleanNestPro helps hosts, property managers and short-term rental
+            owners arrange Airbnb cleaning in Antalya. We coordinate the timing,
+            written turnover checklist and customer communication; independent
+            local providers carry out the agreed cleaning.
           </p>
         </div>
       </section>
@@ -101,10 +101,10 @@ export default function AirbnbCleaningAntalyaPage() {
             </p>
           </div>
           <div>
-            <h2 className="text-base font-semibold">Guest-ready standard</h2>
+            <h2 className="text-base font-semibold">Agreed turnover checklist</h2>
             <p className="mt-2 text-sm text-slate-600">
-              Clean, reset, and presentation-focused so every guest walks into a
-              fresh space.
+              Agree the tasks and priorities for preparing your property before
+              the visit, subject to availability and the property’s condition.
             </p>
           </div>
           <div>

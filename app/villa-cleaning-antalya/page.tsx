@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Villa Cleaning in Antalya | Premium Holiday Home Cleaning",
   description:
-    "Premium villa cleaning in Antalya for holiday homeowners, expats, and short-term rental properties. CleanNestPro helps keep high-standard homes guest-ready with trusted local teams.",
+    "Villa cleaning in Antalya for holiday homeowners, expats and short-term rental properties, coordinated with local teams through written quotes and multilingual support.",
   keywords: [
     "villa cleaning Antalya",
     "holiday home cleaning Antalya",
@@ -50,12 +50,12 @@ const faqs = [
   {
     question: "Do you work with holiday villas and second homes?",
     answer:
-      "Yes. CleanNestPro is designed for holiday homes, seasonal stays, and villas that need reliable, high-standard cleaning between visits or before guest arrivals.",
+      "Yes. CleanNestPro helps arrange cleaning for holiday homes, seasonal stays and villas between visits or before guest arrivals, subject to provider availability and an agreed written scope.",
   },
   {
     question: "Is this suitable for overseas owners?",
     answer:
-      "Yes. Many owners are based outside Turkey and need a cleaning service they can arrange remotely with clear communication and dependable standards.",
+      "Yes. Owners based outside Turkey can request a quote remotely and receive written confirmation of the agreed scope, price and timing.",
   },
   {
     question: "Do you support Airbnb or guest turnovers?",
@@ -83,10 +83,10 @@ export default function VillaCleaningAntalyaPage() {
           </h1>
 
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            CleanNestPro provides premium villa cleaning in Antalya for holiday
-            homeowners, expats, and short-term rental properties. We focus on a
-            reliable, polished standard that helps homes feel fresh, presentable,
-            and ready for owners or guests.
+            CleanNestPro helps holiday homeowners, expats and short-term rental
+            owners arrange villa cleaning in Antalya. Independent local providers
+            carry out the work; we coordinate the written scope, price, timing
+            and multilingual customer support.
           </p>
         </div>
       </section>
@@ -95,7 +95,7 @@ export default function VillaCleaningAntalyaPage() {
         <div className="grid gap-6 rounded-3xl border border-slate-200 bg-white p-8 shadow-sm md:grid-cols-3">
           <div>
             <h2 className="text-base font-semibold text-slate-900">
-              Premium standard
+              Clear written scope
             </h2>
             <p className="mt-2 text-sm leading-7 text-slate-600">
               Ideal for villas, holiday homes, and well-kept residential
@@ -132,8 +132,8 @@ export default function VillaCleaningAntalyaPage() {
 
             <div className="mt-6 space-y-6 text-base leading-8 text-slate-600">
               <p>
-                Villa cleaning in Antalya often needs a different standard from
-                ordinary domestic cleaning. Holiday homes and premium properties
+                Villa cleaning in Antalya may require a different scope from
+                routine apartment cleaning. Holiday homes and larger properties
                 are judged quickly by how they look, smell, and feel the moment
                 someone enters. Dust on surfaces, missed bathroom details, or a
                 kitchen that does not feel fully reset can immediately lower the
@@ -141,8 +141,8 @@ export default function VillaCleaningAntalyaPage() {
               </p>
 
               <p>
-                That is why CleanNestPro focuses on dependable presentation,
-                attention to detail, and a more premium service style. Whether
+                That is why CleanNestPro focuses on clearly agreed requirements,
+                timing and customer follow-up. Whether
                 the property is owner-occupied, used seasonally, or prepared for
                 short-term guests, the goal is simple: a home that feels ready,
                 cared for, and comfortable.
@@ -153,7 +153,7 @@ export default function VillaCleaningAntalyaPage() {
                 in the city year-round. Some visit only during certain seasons.
                 Others manage guest bookings from abroad and need a local team
                 they can trust. CleanNestPro is built around that exact use case:
-                helping remote owners arrange high-quality cleaning support with
+                helping remote owners arrange cleaning with
                 less friction and more confidence.
               </p>
             </div>

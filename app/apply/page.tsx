@@ -152,7 +152,7 @@ export default function ApplyPage() {
                 "Türkçe, İngilizce ve Rusça müşteri desteği",
                 "Bireysel ve kurumsal başvuru",
                 "Planlı ve açık iletişim",
-                "Avrupa standartlarında hizmet anlayışı",
+                "Yazılı iş kapsamı ve özenli hizmet takibi",
               ].map((item) => (
                 <span
                   key={item}

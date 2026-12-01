@@ -2,15 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "About CleanNestPro | International Standards, Local Trust in Antalya",
+  title: "About CleanNestPro | Local Cleaning, Multilingual Support in Antalya",
   description:
     "Learn more about CleanNestPro, a UK-based and Antalya-connected home cleaning brand operated by BetaOffice Ltd for international clients, expats, holiday homeowners, and Airbnb hosts.",
 };
 
 const values = [
   {
-    title: "International standards, local delivery",
-    text: "CleanNestPro is structured around international expectations for trust, communication, and process, while coordinating carefully selected local service delivery in Antalya.",
+    title: "Local cleaning, support designed for international clients",
+    text: "Independent local providers carry out the agreed work in Antalya. CleanNestPro helps you arrange it with multilingual communication, a written quote and scope, and one point of contact.",
   },
   {
     title: "Carefully selected local partners",
@@ -139,8 +139,8 @@ export default function AboutPage() {
               </p>
 
               <p className="mt-4 leading-7 text-slate-600 dark:text-slate-300">
-                The brand is shaped around calm communication, higher standards
-                of presentation, and a clearer sense of accountability — so
+                The brand is shaped around calm communication, written expectations
+                and a clear point of contact — so
                 clients understand who is behind the service, how the process is
                 managed, and why it feels different from a casual listing or
                 anonymous local directory.
@@ -207,8 +207,8 @@ export default function AboutPage() {
                 We believe clients should understand this clearly. That is why we
                 do not present the service as an anonymous marketplace or pretend
                 that every cleaner is directly employed under one roof. Instead,
-                we focus on careful selection, clearer standards, and better
-                oversight of the client journey.
+                we focus on suitable local providers, a clear written scope, and
+                customer support throughout the visit.
               </p>
             </div>
 
@@ -266,7 +266,7 @@ export default function AboutPage() {
       <section className="mx-auto max-w-5xl px-6 pb-20 text-center md:px-8">
         <div className="rounded-[32px] border border-slate-200 bg-white px-8 py-10 shadow-sm dark:border-white/10 dark:bg-white/5">
           <h2 className="text-2xl font-semibold tracking-tight md:text-4xl">
-            Built for clients who value clarity, trust, and international standards
+            Built for clients who value clear communication and follow-up
           </h2>
           <p className="mx-auto mt-4 max-w-3xl leading-8 text-slate-600 dark:text-slate-300">
             If you want a quieter, more trustworthy, and more carefully managed

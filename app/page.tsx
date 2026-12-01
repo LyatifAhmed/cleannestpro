@@ -168,7 +168,7 @@ function extraTaskLabel(task: string, serviceType: ServiceType) {
 }
 
 const trustBadges = [
-  "European-standard communication & coordination",
+  "Multilingual support & written coordination",
   "A real point of contact before, during & after",
   "Secure Stripe payment",
 ];
@@ -245,8 +245,8 @@ const faqs = [
     a: "The on-site cleaning is performed by an independent local service partner. Your booking and payment remain with CleanNestPro, and we remain your point of contact before, during and after the appointment — including when feedback needs to be reviewed or a reasonable solution coordinated.",
   },
   {
-    q: "What do you mean by European-standard service?",
-    a: "We mean European-standard communication, coordination, transparency and customer care: clear written expectations, reliable updates, secure payment, one accountable point of contact and professional follow-up. The physical cleaning is delivered by independent local providers, so we do not present the phrase as a guarantee that every human task or permanent stain will have a flawless result.",
+    q: "What makes the CleanNestPro experience different?",
+    a: "We make arranging cleaning easier for international clients: communication in English, Turkish or Russian, a written scope and confirmed price, booking updates, secure payment and one point of contact for follow-up. Independent local providers deliver the agreed cleaning. We review concerns with the provider, but individual cleaning outcomes depend on the property and agreed scope.",
   },
   {
     q: "What should I do if I notice a missed detail?",
@@ -749,7 +749,7 @@ function getCoordinationServiceJsonLd() {
     },
     availableLanguage: ["English", "Turkish", "Russian"],
     description:
-      "A UK-based cleaning coordination service for international clients in Antalya, built around European-standard communication, clear written coordination, multilingual support, secure payment and accountable service follow-up through independent local providers.",
+      "A UK-based cleaning coordination service for residents and international property owners in Antalya, with multilingual communication, written scope and confirmed quotes, secure payment and one point of contact before, during and after the visit. Independent local providers carry out the cleaning.",
   };
 }
 
@@ -1231,11 +1231,10 @@ export default function Home() {
                   className="mx-auto inline-flex rounded-full border border-white/30 bg-[#0c2428]/50 px-4 py-1.5 text-sm text-white shadow-sm backdrop-blur-md"
                 >
                   <span className="sm:hidden">
-                    European-standard coordination in Antalya
+                    Cleaning for international residents
                   </span>
                   <span className="hidden sm:inline">
-                    European-standard communication and coordination for
-                    cleaning in Antalya
+                    Designed for international residents in Antalya
                   </span>
                 </motion.div>
 
@@ -1252,14 +1251,14 @@ export default function Home() {
                   className="mx-auto mt-5 max-w-3xl text-base leading-7 text-white/92 drop-shadow-[0_2px_10px_rgba(0,0,0,0.35)] sm:text-lg sm:leading-8 lg:text-xl lg:leading-8"
                 >
                   <span className="sm:hidden">
-                    Local professionals deliver the cleaning. We deliver the
-                    clarity, communication and follow-through around it.
+                    Local professionals carry out the cleaning. We make it easier
+                    to arrange, with multilingual support and one point of contact.
                   </span>
                   <span className="hidden sm:inline">
-                    Independent local professionals perform the on-site work.
-                    CleanNestPro gives you European-standard communication,
-                    written coordination and one accountable point of contact
-                    before, during and after the visit.
+                    Independent local cleaning professionals carry out the work.
+                    CleanNestPro makes the experience easier with multilingual
+                    communication, clear written expectations and one point of
+                    contact before, during and after the visit.
                   </span>
                 </motion.p>
 
@@ -1486,17 +1485,17 @@ export default function Home() {
                 variants={fadeUp}
                 className="text-3xl font-semibold tracking-tight md:text-5xl"
               >
-                Our standard is how the whole experience is managed
+                Local expertise. Clear communication. Thoughtful coordination.
               </motion.h2>
 
               <motion.p
                 variants={fadeUp}
                 className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300"
               >
-                “European-standard” at CleanNestPro refers to professional
-                communication, clear coordination, accountability and service
-                recovery. The on-site cleaning itself is carried out by
-                independent local professionals.
+                We focus on the experience around your cleaning: clear written
+                requirements, confirmed pricing, multilingual updates and
+                follow-up when something needs attention. Independent local
+                professionals carry out the agreed on-site work.
               </motion.p>
             </motion.div>
 
@@ -1651,12 +1650,12 @@ export default function Home() {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
-                  European-standard coordination, locally delivered cleaning
+                  Clear coordination, locally delivered cleaning
                 </h3>
                 <p className="mt-2 leading-7 text-slate-600 dark:text-slate-300">
-                  Our European-standard promise is about communication,
-                  coordination and customer care — not a claim that every local
-                  provider or every human cleaning task will be flawless. An
+                  Our service is designed around communication, coordination
+                  and customer care — with written expectations and follow-up
+                  if something needs attention. An
                   independent local partner performs the on-site work;
                   CleanNestPro remains responsible for managing your experience
                   and response.
@@ -1726,7 +1725,7 @@ export default function Home() {
                     <li>{quoteLocale === "tr" ? "• Çok dilli iletişim ve güvenli Stripe ödemesi" : quoteLocale === "ru" ? "• Поддержка на разных языках и безопасная оплата Stripe" : "• Multilingual communication and secure Stripe payment"}</li>
                     <li>{quoteLocale === "tr" ? "• Hizmet sonrası takip ve sorunların çözüm koordinasyonu" : quoteLocale === "ru" ? "• Контроль после уборки и решение вопросов" : "• Service follow-up and constructive issue coordination"}</li>
                   </ul>
-                  <p className="mt-5 border-t border-slate-200 pt-5 text-sm leading-6 text-slate-500 dark:border-white/10 dark:text-slate-400">{quoteLocale === "tr" ? "Temizlik yerinde bağımsız yerel hizmet sağlayıcıları tarafından yapılır. CleanNestPro iletişim, koordinasyon, şeffaflık ve müşteri desteğinden sorumludur. Sonuçlar mülkün durumuna ve işin koşullarına göre değişebilir." : quoteLocale === "ru" ? "Уборку выполняют независимые местные партнёры. CleanNestPro отвечает за коммуникацию, координацию и поддержку. Результат зависит от состояния объекта и условий работы." : "On-site cleaning is performed by an independent local service partner. CleanNestPro’s European-standard promise relates to communication, coordination, transparency and customer care. Cleaning outcomes can vary with property condition, access, time and the limits of stain or material treatment."}</p>
+                  <p className="mt-5 border-t border-slate-200 pt-5 text-sm leading-6 text-slate-500 dark:border-white/10 dark:text-slate-400">{quoteLocale === "tr" ? "Temizlik yerinde bağımsız yerel hizmet sağlayıcıları tarafından yapılır. CleanNestPro, çok dilli iletişim, yazılı iş kapsamı, teyit edilmiş fiyat ve hizmet sonrası destek için tek iletişim noktanızdır. Sonuçlar mülkün durumuna ve işin koşullarına göre değişebilir." : quoteLocale === "ru" ? "Уборку выполняют независимые местные партнёры. CleanNestPro — ваша единая точка контакта: общение на русском, английском или турецком языке, письменное согласование работ и цены, поддержка после уборки. Результат зависит от состояния объекта и условий работы." : "Independent local partners carry out the cleaning. CleanNestPro is your point of contact for multilingual communication, written scope and confirmed pricing, booking updates and service follow-up. Cleaning outcomes can vary with property condition, access, time and the limits of stain or material treatment."}</p>
                 </div>
               </motion.div>
 
