@@ -37,8 +37,11 @@ export default function Footer({ locale = "en" }: { locale?: "en" | "ru" }) {
                     Клининг в Коньяалты
                   </Link>
                 </li>
+                <li><Link href="/ru/uborka-posle-pereezda-antaliya">Уборка при переезде</Link></li>
+                <li><Link href="/ru/uborka-vill-antaliya">Уборка вилл</Link></li>
+                <li><Link href="/ru/ceny-na-uborku-antaliya">Цены на уборку</Link></li>
                 <li>
-                  <Link href="/#quote-form">Получить расчёт</Link>
+                  <Link href="/?lang=ru#quote-form">Получить расчёт</Link>
                 </li>
               </ul>
             </div>
@@ -48,7 +51,7 @@ export default function Footer({ locale = "en" }: { locale?: "en" | "ru" }) {
 
               <ul className="mt-4 space-y-3 text-sm text-slate-600">
                 <li>
-                  <Link href="/ru/klining-konyaalti">Хурма</Link>
+                  <Link href="/ru/uborka-kvartir-hurma">Хурма</Link>
                 </li>
                 <li>
                   <Link href="/ru/klining-konyaalti">Лиман</Link>
