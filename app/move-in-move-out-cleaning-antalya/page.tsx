@@ -5,7 +5,7 @@ const canonical = "https://www.cleannestpro.com/move-in-move-out-cleaning-antaly
 export const metadata: Metadata = {
   title: "Move In & Move Out Cleaning in Antalya",
   description: "Move-in and move-out cleaning in Antalya for tenants, landlords and property owners. Detailed property-transition cleaning with clear online quotes.",
-  alternates: { canonical },
+  alternates: { canonical, languages: { en: canonical, ru: "https://www.cleannestpro.com/ru/uborka-posle-pereezda-antaliya", "x-default": canonical } },
   openGraph: { title: "Move In & Move Out Cleaning in Antalya", description: "Detailed cleaning for property handovers, new tenants and fresh starts in Antalya.", url: canonical, siteName: "CleanNestPro", type: "website", images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Move-in and move-out cleaning in Antalya" }] },
 };
 
