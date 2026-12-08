@@ -206,6 +206,10 @@ const config: SeoPageConfig = {
   ],
 
   related: [
+    { href: "/ru/uborka-posle-pereezda-antaliya", label: "Уборка при переезде" },
+    { href: "/ru/uborka-kvartir-hurma", label: "Уборка квартир в Хурме" },
+    { href: "/ru/ceny-na-uborku-antaliya", label: "Цены на уборку" },
+
     {
       href: "/ru/generalnaya-uborka-antaliya",
       label: "Генеральная уборка в Анталье",
@@ -213,10 +217,6 @@ const config: SeoPageConfig = {
     {
       href: "/ru/klining-konyaalti",
       label: "Уборка в Коньяалты и Хурме",
-    },
-    {
-      href: "/ru/uborka-airbnb-antaliya",
-      label: "Уборка Airbnb в Анталье",
     },
     {
       href: "/ru/uborka-vill-antaliya",
