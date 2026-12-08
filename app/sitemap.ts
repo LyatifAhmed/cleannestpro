@@ -4,6 +4,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.cleannestpro.com";
 
   return [
+    ...["uborka-kvartir-hurma", "ceny-na-uborku-antaliya"].map((slug) => ({ url: `${baseUrl}/ru/${slug}`, changeFrequency: "weekly" as const, priority: 0.85 })),
+    ...[["uborka-posle-pereezda-antaliya", "move-in-move-out-cleaning-antalya"], ["uborka-vill-antaliya", "villa-cleaning-antalya"]].map(([ru, en]) => ({ url: `${baseUrl}/ru/${ru}`, changeFrequency: "weekly" as const, priority: 0.9, alternates: { languages: { en: `${baseUrl}/${en}`, ru: `${baseUrl}/ru/${ru}`, "x-default": `${baseUrl}/${en}` } } })),
     ...["luks-villa-temizligi-antalya", "profesyonel-ev-temizligi-antalya", "detayli-temizlik-antalya"].map((slug) => ({
       url: `${baseUrl}/tr/${slug}`,
       changeFrequency: "monthly" as const,
@@ -39,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/villa-cleaning-antalya`,
       changeFrequency: "weekly",
       priority: 0.9,
+      alternates: { languages: { en: `${baseUrl}/villa-cleaning-antalya`, ru: `${baseUrl}/ru/uborka-vill-antaliya`, "x-default": `${baseUrl}/villa-cleaning-antalya` } },
     },
     {
       url: `${baseUrl}/airbnb-cleaning-antalya`,
@@ -72,6 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/move-in-move-out-cleaning-antalya`,
       changeFrequency: "weekly",
       priority: 0.85,
+      alternates: { languages: { en: `${baseUrl}/move-in-move-out-cleaning-antalya`, ru: `${baseUrl}/ru/uborka-posle-pereezda-antaliya`, "x-default": `${baseUrl}/move-in-move-out-cleaning-antalya` } },
     },
     {
       url: `${baseUrl}/ru`, changeFrequency: "weekly", priority: 0.9,
