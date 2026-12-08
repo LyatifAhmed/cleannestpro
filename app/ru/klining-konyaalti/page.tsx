@@ -31,7 +31,12 @@ const config: SeoPageConfig = {
     { question: "Убираете меблированные квартиры?", answer: "Да. Укажите мебель и отдельно отметьте химчистку дивана, шкафы, духовку, холодильник, окна или балкон, если это требуется." },
     { question: "Можно организовать уборку из другой страны?", answer: "Да, если заранее согласованы доступ, ключи и контакт на месте при необходимости." },
   ],
-  related: [{ href: "/ru/uborka-kvartir-antaliya", label: "Уборка квартир" }, { href: "/ru/generalnaya-uborka-antaliya", label: "Генеральная уборка" }, { href: "/ru", label: "Все услуги" }],
+  related: [
+    { href: "/ru/uborka-posle-pereezda-antaliya", label: "Уборка при переезде" },
+    { href: "/ru/uborka-kvartir-hurma", label: "Уборка квартир в Хурме" },
+    { href: "/ru/uborka-vill-antaliya", label: "Уборка вилл" },
+    { href: "/ru/ceny-na-uborku-antaliya", label: "Цены на уборку" },
+{ href: "/ru/uborka-kvartir-antaliya", label: "Уборка квартир" }, { href: "/ru/generalnaya-uborka-antaliya", label: "Генеральная уборка" }, { href: "/ru", label: "Все услуги" }],
   ctaTitle: "Запросите уборку в Коньяалты", ctaText: "Укажите Хурму, Лиман, Сарысу или другой микрорайон, добавьте сведения о жилье и выберите удобную дату.",
 };
 export default function RussianKonyaaltiCleaningPage() { return <SeoServicePage config={config} />; }
