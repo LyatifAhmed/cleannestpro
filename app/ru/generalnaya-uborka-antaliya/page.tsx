@@ -31,7 +31,12 @@ const config: SeoPageConfig = {
     { question: "Моете ли вы окна снаружи?", answer: "Только там, где стекло можно безопасно достать изнутри или с защищённой террасы. Опасные высотные работы не выполняются." },
     { question: "Фотографии обязательны?", answer: "Нет. Фотографии помогают оценке, но подробного письменного описания достаточно для первоначального расчёта." },
   ],
-  related: [{ href: "/ru/uborka-kvartir-antaliya", label: "Уборка квартир" }, { href: "/ru/klining-konyaalti", label: "Клининг в Коньяалты" }, { href: "/ru", label: "Все услуги" }],
+  related: [
+    { href: "/ru/uborka-posle-pereezda-antaliya", label: "Уборка при переезде" },
+    { href: "/ru/uborka-kvartir-hurma", label: "Уборка квартир в Хурме" },
+    { href: "/ru/uborka-vill-antaliya", label: "Уборка вилл" },
+    { href: "/ru/ceny-na-uborku-antaliya", label: "Цены на уборку" },
+{ href: "/ru/uborka-kvartir-antaliya", label: "Уборка квартир" }, { href: "/ru/klining-konyaalti", label: "Клининг в Коньяалты" }, { href: "/ru", label: "Все услуги" }],
   ctaTitle: "Запросите расчёт генеральной уборки", ctaText: "Опишите площадь, состояние жилья, удобную дату и дополнительные задачи. Мы проверим детали до подтверждения цены.",
 };
 export default function RussianDeepCleaningPage() { return <SeoServicePage config={config} />; }
