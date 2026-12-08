@@ -16,6 +16,7 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "https://www.cleannestpro.com/villa-cleaning-antalya",
+    languages: { en: "https://www.cleannestpro.com/villa-cleaning-antalya", ru: "https://www.cleannestpro.com/ru/uborka-vill-antaliya", "x-default": "https://www.cleannestpro.com/villa-cleaning-antalya" },
   },
   openGraph: {
     title: "Villa Cleaning in Antalya | Premium Holiday Home Cleaning",
